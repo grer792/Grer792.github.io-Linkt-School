@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skolportal</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      background: #f0f4ff;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 40px 20px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+      color: #222;
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #666;
+      margin-bottom: 40px;
+      font-size: 1rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      color: white;
+      border-radius: 16px;
+      padding: 30px 20px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      text-align: center;
+      min-height: 120px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+
+    .card .icon {
+      font-size: 2rem;
+      margin-bottom: 10px;
+    }
+
+    .c1 { background: linear-gradient(135deg, #f7971e, #ffd200); }
+    .c2 { background: linear-gradient(135deg, #43cea2, #185a9d); }
+    .c3 { background: linear-gradient(135deg, #ee0979, #ff6a00); }
+    .c4 { background: linear-gradient(135deg, #8e44ad, #3498db); }
+    .c5 { background: linear-gradient(135deg, #11998e, #38ef7d); }
+    .c6 { background: linear-gradient(135deg, #f953c6, #b91d73); }
+    .c7 { background: linear-gradient(135deg, #f64f59, #c0392b); }
+    .c8 { background: linear-gradient(135deg, #4776e6, #8e54e9); }
+  </style>
+</head>
+<body>
+
+  <h1>📚 Skolportal</h1>
+  <p class="subtitle">Klicka på ett ämne för att öppna kursen</p>
+
+  <div class="grid">
+
+    <a class="card c1" href="https://vrskolor.instructure.com/courses/15846" target="_blank">
+      <span class="icon">✝️</span>
+      Religion
+    </a>
+
+    <a class="card c2" href="https://vrskolor.instructure.com/courses/15906" target="_blank">
+      <span class="icon">🇬🇧</span>
+      Engelska
+    </a>
+
+    <a class="card c3" href="https://vrskolor.instructure.com/courses/15907" target="_blank">
+      <span class="icon">📊</span>
+      Företagsekonomi
+    </a>
+
+    <a class="card c4" href="https://vrskolor.instructure.com/courses/15908" target="_blank">
+      <span class="icon">🌍</span>
+      Internationell ekonomi
+    </a>
+
+    <a class="card c5" href="https://vrskolor.instructure.com/courses/15847" target="_blank">
+      <span class="icon">🔢</span>
+      Matte
+    </a>
+
+    <a class="card c6" href="https://vrskolor.instructure.com/courses/15844" target="_blank">
+      <span class="icon">🏛️</span>
+      Samhällskunskap / Svenska
+    </a>
+
+    <a class="card c7" href="https://vrskolor.instructure.com/courses/15713" target="_blank">
+      <span class="icon">⚽</span>
+      Idrott och hälsa
+    </a>
+
+    <a class="card c8" href="https://vrskolor.instructure.com/courses/15871" target="_blank">
+      <span class="icon">🎯</span>
+      Ämnesflex
+    </a>
+
+  </div>
+
+</body>
+</html>
